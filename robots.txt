@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://neolocalai.isroot.in/sitemap.xml
+Sitemap: https://xenon-ai-eqy.pages.dev/sitemap.xml
