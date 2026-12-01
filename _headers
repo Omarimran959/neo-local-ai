@@ -1,0 +1,18 @@
+# Cloudflare Pages response headers. This file is read by Pages and is not served.
+# Headers only: no Content-Security-Policy, so the inline JSON-LD and existing
+# scripts behave exactly as they did on GitHub Pages.
+
+/*
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: strict-origin-when-cross-origin
+  X-Frame-Options: DENY
+  Permissions-Policy: camera=(), microphone=(), geolocation=()
+
+# Images are not fingerprinted, so keep the cache to one day.
+/assets/*
+  Cache-Control: public, max-age=86400
+
+# Release files have versioned names; checksums sit next to them.
+/downloads/*
+  Cache-Control: public, max-age=86400
+  X-Robots-Tag: noindex

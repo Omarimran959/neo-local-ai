@@ -1,11 +1,65 @@
-# Neo Local AI
+# XENON AI
 
-The official download website for Neo Local AI, an independent project by Omar Imran.
+The official download website for XENON AI, an independent project by Omar Imran.
 
-Website: https://neolocalai.isroot.in/
+Static HTML, CSS and JavaScript. There is no framework, no build step, no
+server code and no environment variables. This repository contains the public
+website and distributable app packages only. Each installed app runs the AI
+models on its own computer. Conversations and personal memory are never hosted
+here.
 
-Static HTML, CSS and JavaScript hosted with GitHub Pages. This repository contains the public website and distributable app packages only. Each installed app runs the AI models on its own computer. Conversations and personal memory are never hosted here.
+The current release is 2.0.0: an early-access Apple silicon Mac app and a
+Windows x64 preview with a guided EXE installer. Both include saved
+conversations, Model hub, prompt plugins, local integrations, appearance
+settings and the opt-in local API. Qwen3.5 4B is an optional, checksum-verified
+2.74 GB Model hub download. Media engines and weights are separate downloads.
+Obsidian memory is available on Mac only. Model and runtime attributions are
+listed in credits.html and included with the app. Packaging checks do not
+guarantee error-free operation on every computer.
 
-The current release is Neo Local AI 2.0.0: an early-access Apple silicon Mac app and a Windows x64 preview with a guided EXE installer. Both include saved conversations, Model hub, prompt plugins, local integrations, appearance settings and the opt-in local API. Qwen3.5 4B is an optional, checksum-verified 2.74 GB Model hub download. Media engines and weights are separate downloads. Obsidian memory is available on Mac only. Model and runtime attributions are listed in credits.html and included with the app. Packaging checks do not guarantee error-free operation on every computer.
+> The 2.0.0 packages in `downloads/` were built before the rename. Their file
+> names, installer product name, install folder and in-app screenshots still
+> say "Neo Local AI" until the app is rebuilt. Renaming the files here would
+> break their published SHA-256 checksums.
 
-All canonical URLs and the sitemap use the custom domain. Google chooses indexing and displayed results; this configuration does not guarantee a search ranking.
+## Hosting
+
+### Cloudflare Pages (target)
+
+Connect this repository in the Cloudflare dashboard
+(Workers & Pages → Create → Pages → Connect to Git) with:
+
+| Setting | Value |
+| --- | --- |
+| Framework preset | None |
+| Build command | *(leave empty)* |
+| Build output directory | `/` |
+| Root directory | `/` |
+| Environment variables | none |
+
+`_headers` sets security and cache headers on Pages. Pages serves pages without
+the `.html` suffix (`/about.html` redirects to `/about`); links still work.
+
+### GitHub Pages (current)
+
+The site is live on GitHub Pages at https://neolocalai.isroot.in/ (set by
+`CNAME`). Canonical URLs, Open Graph images, `robots.txt` and `sitemap.xml`
+still use that address. Change them in one pass once the new address is live:
+
+```
+index.html, about.html, about-ai.html, credits.html, studio.html,
+robots.txt, sitemap.xml
+```
+
+Google chooses indexing and displayed results; this configuration does not
+guarantee a search ranking.
+
+## Preview locally
+
+Any static file server works, for example:
+
+```
+python -m http.server 8080
+```
+
+then open http://localhost:8080/.

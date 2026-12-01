@@ -35,7 +35,7 @@
   themeButtons.forEach(button => button.addEventListener('click', () => {
     const theme = button.dataset.theme;
     image.src = `assets/app-${theme}.png`;
-    image.alt = `Neo Local AI interface in ${theme} mode, with Chat, Code and Images assistants`;
+    image.alt = `XENON AI interface in ${theme} mode, with Chat, Code and Images assistants`;
     themeButtons.forEach(item => {
       const selected = item === button;
       item.classList.toggle('selected', selected);
