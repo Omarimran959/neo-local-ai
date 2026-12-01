@@ -34,7 +34,7 @@
   show(0);
   themeButtons.forEach(button => button.addEventListener('click', () => {
     const theme = button.dataset.theme;
-    image.src = `assets/app-${theme}.png`;
+    image.src = `assets/app-${theme}.png?v=xenon1`;
     image.alt = `XENON AI interface in ${theme} mode, with Chat, Code and Images assistants`;
     themeButtons.forEach(item => {
       const selected = item === button;
