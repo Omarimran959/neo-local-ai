@@ -22,6 +22,18 @@ guarantee error-free operation on every computer.
 > say "Neo Local AI" until the app is rebuilt. Renaming the files here would
 > break their published SHA-256 checksums.
 
+## Home page (built, do not hand-edit)
+
+Since 2026-12-03 the home page is the animated site whose source lives in
+`AXIOM-phase1/xenon-web/` (Next.js, static export). `index.html`, `404.html`,
+`404/`, `_not-found/`, `_next/`, `index.txt` and the `__next.*` files are its
+build output. To change the home page, edit `xenon-web/`, run
+`npm run build`, and copy `xenon-web/out/*` here.
+
+The other pages (`about.html`, `about-ai.html`, `credits.html`,
+`studio.html`) and `downloads/` are still the hand-written static site; the
+new home page links to them.
+
 ## Hosting
 
 ### Cloudflare Pages (target)
