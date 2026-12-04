@@ -1,17 +1,20 @@
 {
-  "version": "2.0.0",
-  "date": "2026-10-04",
+  "version": "2.1.0",
   "channel": "preview",
+  "note": "Mac is on 2.1.0. Windows stays on 2.0.0 until a 2.1.0 Windows build exists.",
   "downloads": [
     {
-      "file": "downloads/Neo-Local-AI-2.0.0-Mac.zip",
+      "file": "downloads/Neo-Local-AI-2.1.0-Mac.zip",
+      "version": "2.1.0",
       "platform": "mac-arm64",
       "kind": "app-zip",
-      "bytes": 22441641,
-      "sha256": "8c8d91645ff728aa4a8358af6b8607b95996658c09aad8566825d986aa4a682b"
+      "bytes": 22711566,
+      "sha256": "0f8368ec2c85f4dd6da1c038e6fc17b8851f5fd926a61a8191f1752afef7e25a"
     },
     {
       "file": "downloads/Neo-Local-AI-2.0.0-Windows-x64-Setup.exe",
+      "version": "2.0.0",
+      "date": "2026-10-04",
       "platform": "windows-x64",
       "kind": "installer",
       "bytes": 18692579,
@@ -19,6 +22,8 @@
     },
     {
       "file": "downloads/Neo-Local-AI-2.0.0-Windows-x64-preview.zip",
+      "version": "2.0.0",
+      "date": "2026-10-04",
       "platform": "windows-x64",
       "kind": "portable-zip",
       "bytes": 23950508,

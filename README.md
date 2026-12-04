@@ -52,7 +52,7 @@ Connect this repository in the Cloudflare dashboard
 `_headers` sets security and cache headers on Pages. Pages serves pages without
 the `.html` suffix (`/about.html` redirects to `/about`); links still work.
 
-Live at https://xenon-ai-eqy.pages.dev/ (project `xenon-ai`, production branch
+Live at https://getxenonai.pages.dev/ (project `xenon-ai`, production branch
 `xenon-ai-cloudflare`). `404.html` is the not-found page; without it Pages
 would answer unknown URLs with the home page.
 
@@ -61,7 +61,7 @@ would answer unknown URLs with the home page.
 `main` is still served by GitHub Pages at https://neolocalai.isroot.in/ (set by
 `CNAME`). Canonical URLs, Open Graph tags, `robots.txt` and `sitemap.xml` now
 use the Cloudflare address with clean URLs (`/about`, not `/about.html`).
-When the custom domain is live, replace `https://xenon-ai-eqy.pages.dev/` in:
+When the custom domain is live, replace `https://getxenonai.pages.dev/` in:
 
 ```
 index.html, about.html, about-ai.html, credits.html, studio.html,

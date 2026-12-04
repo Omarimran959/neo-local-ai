@@ -1,0 +1,58 @@
+1:"$Sreact.fragment"
+2:"/_next/static/chunks/3kd0gwfm-w7nu.js"
+3:I[39756,["$2"],"default"]
+4:I[37457,["$2"],"default"]
+13:"ViewportBoundary"
+14:I[97367,["$2"],"$13"]
+15:"MetadataBoundary"
+16:I[97367,["$2"],"$15"]
+17:"$Sreact.suspense"
+18:I[27201,["$2"],"IconMark"]
+:HL["/_next/static/chunks/29l46i8gzbijf.css","style"]
+:HL["/_next/static/chunks/1i48f4cxd0-af.css","style"]
+6:X
+9:X
+9:C
+b:T440,
+.founder-root [data-slot='elias'], .founder-root .ea-hero {
+  --color-ea-page: #f1f7f0;
+  --color-ea-accent: #0f8a5f;
+  --color-ea-ink: #0b1a13;
+  --color-ea-muted: #52645a;
+  --color-ea-paper: #d9eee1;
+  --font-ea-display: 'Inter', 'Inter Fallback';
+  --font-ea-sans: 'Figtree', 'Figtree Fallback';
+  --font-ea-mono: 'IBM Plex Mono', 'IBM Plex Mono Fallback';
+}
+.founder-root .ea-hero { background: radial-gradient(120% 80% at 85% 10%, #ffe6d6 0%, transparent 45%), radial-gradient(90% 70% at 0% 100%, #cdeedd 0%, transparent 55%), #f1f7f0; }
+.founder-root .ea-name, .founder-root .ea-nav-logo, .founder-root .ea-splash-name { font-family: 'Bricolage Grotesque', 'Bricolage Grotesque Fallback'; }
+.founder-root .ea-name-first { color: #f0634a; }
+.founder-root .ea-name-last { color: #0b1a13; }
+.fd-display { font-family: 'Inter', 'Inter Fallback'; }
+.fd-sans { font-family: 'Figtree', 'Figtree Fallback'; }
+.fd-mono { font-family: 'IBM Plex Mono', 'IBM Plex Mono Fallback'; }
+html { scroll-behavior: smooth; }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+a:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","div",null,{"className":"founder-root","children":[["$","style",null,{"children":"$b"}],["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"{\"@context\":\"https://schema.org\",\"@type\":\"Person\",\"name\":\"Omar Imran\",\"description\":\"Omar Imran is an independent creator and founder exploring artificial intelligence, software and interactive experiences, and an AI engineer in training.\",\"knowsAbout\":[\"Python\",\"Artificial intelligence\",\"Large language model integration\",\"APIs\",\"Automation\",\"Interface design\"]}"}}],["$","a",null,{"href":"/","aria-label":"Back to the XENON AI home page","className":"group fixed bottom-4 left-4 z-[60] inline-flex items-center gap-2 rounded-full border border-[#0b1a13]/10 bg-white/75 py-2 pl-2.5 pr-4 text-sm font-medium text-[#0b1a13] shadow-[0_8px_30px_-10px_rgba(11,26,19,.45)] backdrop-blur-xl transition hover:bg-white focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#0f8a5f] sm:bottom-6 sm:left-6","children":["$Lc","XENON AI"]}],"$Ld","$Le"]}],["$Lf","$L10"],"$L11"]}],"p":"$@12","v":null,"s":"$6"}}]]
+7:[["children",{"s":"founder","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]]}],"p":"$@8","v":"$9","s":"$6"},"c":"$Qa"}]]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/29l46i8gzbijf.css","precedence":"next"}],["$","link","1",{"rel":"stylesheet","href":"/_next/static/chunks/1i48f4cxd0-af.css","precedence":"next"}],["$","script","script-0",{"src":"/_next/static/chunks/3kd0gwfm-w7nu.js","async":true}]],["$","html",null,{"lang":"en","className":"sj9iba_variable kee_Ma_variable _BnQ1G_variable","children":["$","body",null,{"className":"grain","children":["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}],"notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]]}]}]}]]}],"p":"$@5","v":null,"s":"$6"},"c":"$Q7"},"h":{"r":["$","$1","h",{"children":[null,["$","$L14",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#111815"}]]}],["$","$L16",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$17",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Omar Imran — Independent creator & AI engineer in training"}],["$","meta","1",{"name":"description","content":"Omar Imran is an independent creator and founder exploring artificial intelligence, software and interactive experiences, and an AI engineer in training."}],["$","meta","2",{"name":"author","content":"Omar Imran"}],["$","link","3",{"rel":"canonical","href":"https://getxenonai.pages.dev/founder/"}],["$","meta","4",{"property":"og:title","content":"Omar Imran — Independent creator & AI engineer in training"}],["$","meta","5",{"property":"og:description","content":"Omar Imran is an independent creator and founder exploring artificial intelligence, software and interactive experiences, and an AI engineer in training."}],["$","meta","6",{"property":"og:url","content":"https://getxenonai.pages.dev/founder/"}],["$","meta","7",{"property":"og:image","content":"https://getxenonai.pages.dev/founder/omar-black-suit.jpg"}],["$","meta","8",{"property":"og:image:width","content":"1087"}],["$","meta","9",{"property":"og:image:height","content":"1447"}],["$","meta","10",{"property":"og:image:alt","content":"Omar Imran in a black suit"}],["$","meta","11",{"property":"og:type","content":"profile"}],["$","meta","12",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","13",{"name":"twitter:title","content":"Omar Imran"}],["$","meta","14",{"name":"twitter:description","content":"Omar Imran is an independent creator and founder exploring artificial intelligence, software and interactive experiences, and an AI engineer in training."}],["$","meta","15",{"name":"twitter:image","content":"https://getxenonai.pages.dev/founder/omar-black-suit.jpg"}],["$","link","16",{"rel":"icon","href":"/logo.svg"}],["$","$L18","17",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@19","v":null,"s":"$6"}},"u":"$@1a","b":"_OFXS_mDhjd_w6uXbo6xX"}
+1b:"/_next/static/chunks/44ky-vsyvytca.js"
+1c:"/_next/static/chunks/3cqvjxh-cgau4.js"
+1d:I[5014,["$2","$1b","$1c"],"default"]
+1e:I[62858,["$2","$1b","$1c"],"default"]
+1f:I[45317,["$2","$1b","$1c"],"FounderSections"]
+20:I[97367,["$2"],"OutletBoundary"]
+c:["$","span",null,{"className":"grid size-7 place-items-center rounded-full bg-[#0b1a13] text-[#e4eee5] transition-transform group-hover:-translate-x-0.5","children":["$","$L1d",null,{"icon":{"name":"arrow-left","size":24,"node":[["path",{"d":"m12 19-7-7 7-7","key":"1l729n"}],["path",{"d":"M19 12H5","key":"x3x0zl"}]]},"className":"size-4","aria-hidden":true}]}]
+d:["$","$L1e",null,{"brand":{"name":"Omar","href":"#top"},"navLinks":{"left":[{"label":"Home","href":"#top","active":true},{"label":"About","href":"#about"}],"right":[{"label":"Projects","href":"#projects"},{"label":"Learning","href":"#learning"}]},"navCta":{"label":"Contact","href":"#contact"},"navStatus":{"label":"Now building","detail":"MAX / AXIOM"},"name":{"first":"Omar","last":"Imran"},"intro":{"roles":["Independent creator","Founder","AI engineer in training"],"headline":["Exploring AI,","software and","interactive","experiences."],"description":"Learning Python, AI and LLM integration, APIs, automation and interface design by pairing structured courses with hands-on projects."},"portrait":{"src":"/founder/omar-black-suit-cutout.webp","width":716,"height":1206,"alt":"Omar Imran in a black suit and tie, hands in pockets, looking to the side"},"books":[{"label":"Work in progress","title":"MAX / AXIOM","coverLines":["MAX","/","AXIOM"],"topics":["Routing","Memory","Tools"],"art":"lamp","image":{"src":"/founder/max-axiom-cover.webp","alt":"MAX / AXIOM cover: a glowing amber core inside rings of teal and violet circuit lines"},"colors":{"cover":"#0a1226","type":"#e8eefc","spine":"#141f3d"},"chapter":"Early-stage prototype","chapterTitle":"Personal intelligence","text":"MAX is the experience you talk to. AXIOM is the system underneath: model routing, task state, memory, permissions, tools and recovery."},{"label":"In development","title":"HeistTown","coverLines":["Heist","Town"],"topics":["Unity","PC","Third-person"],"art":"path","image":{"src":"/founder/heisttown-cover.webp","alt":"HeistTown cover: a lone figure on a rain-wet city street at night, under streetlights and neon signs"},"colors":{"cover":"#14262c","type":"#f3ece0","spine":"#1d3a40"},"chapter":"Original game project","chapterTitle":"A reactive neighbourhood","text":"A PC-first, third-person game built in Unity: take on objectives, escape, sell the loot and progress, with character customisation."}],"bookCard":{"href":"#projects","open":"Open","close":"Close and show the next project","folio":"1"},"letter":{"eyebrow":"Goals, written to tomorrow","greeting":"Dear tomorrow,","stamp":"Seal & send","postmark":"Tomorrow","seal":"O","sealing":"Sealed for tomorrow","messages":["I will keep studying artificial intelligence and go further with it.","I will strengthen my software-engineering fundamentals.","I will build intelligent systems that are dependable and human-centred.","I will take my projects from early prototypes to complete, useful experiences."],"counter":"Goal"},"socialLinks":[{"label":"GitHub","href":"https://github.com/Omarimran959"},{"label":"Email","href":"mailto:omarimran959@gmail.com"}]}]
+e:["$","$L1f",null,{}]
+f:["$","script","script-0",{"src":"/_next/static/chunks/44ky-vsyvytca.js","async":true}]
+10:["$","script","script-1",{"src":"/_next/static/chunks/3cqvjxh-cgau4.js","async":true}]
+11:["$","$L20",null,{"children":["$","$17",null,{"name":"Next.MetadataOutlet","children":"$@21"}]}]
+6:300
+21:null
+1a:true
+6:C
+8:"$undefined"
+5:"$undefined"
+19:"$undefined"
+12:"$undefined"

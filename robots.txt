@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://xenon-ai-eqy.pages.dev/sitemap.xml
+Sitemap: https://getxenonai.pages.dev/sitemap.xml
