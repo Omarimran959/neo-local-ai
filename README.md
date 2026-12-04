@@ -52,16 +52,24 @@ Connect this repository in the Cloudflare dashboard
 `_headers` sets security and cache headers on Pages. Pages serves pages without
 the `.html` suffix (`/about.html` redirects to `/about`); links still work.
 
-Live at https://getxenonai.pages.dev/ (project `xenon-ai`, production branch
-`xenon-ai-cloudflare`). `404.html` is the not-found page; without it Pages
-would answer unknown URLs with the home page.
+Live at https://getxenonai.pages.dev/ (Cloudflare Pages project `getxenonai`,
+direct upload, not Git-connected; deploy with `../xenon-web/deploy.ps1`). This
+branch `xenon-ai-cloudflare` is the record of what is live: push it after each
+deploy. `404.html` is the not-found page; without it Pages would answer
+unknown URLs with the home page. The old project `xenon-ai`
+(xenon-ai-eqy.pages.dev) was deleted on 2026-12-04.
 
-### GitHub Pages (old site)
+### GitHub Pages (old site, retired)
 
-`main` is still served by GitHub Pages at https://neolocalai.isroot.in/ (set by
-`CNAME`). Canonical URLs, Open Graph tags, `robots.txt` and `sitemap.xml` now
-use the Cloudflare address with clean URLs (`/about`, not `/about.html`).
-When the custom domain is live, replace `https://getxenonai.pages.dev/` in:
+`main` is served by GitHub Pages at https://neolocalai.isroot.in/ (set by
+`CNAME`). Since 2026-12-04 every page there, and any unknown path via its
+`404.html`, forwards to the same page on getxenonai.pages.dev; the old site
+files are in `main`'s history.
+
+Canonical URLs, Open Graph tags, `robots.txt` and `sitemap.xml` use the
+Cloudflare address with clean URLs (`/about`, not `/about.html`). If a custom
+domain is ever added, replace `https://getxenonai.pages.dev/` in
+`xenon-web/lib/xenon.ts`, `xenon-web/app/layout.tsx` and:
 
 ```
 index.html, about.html, about-ai.html, credits.html, studio.html,
