@@ -6,7 +6,7 @@ on:
       installer_url:
         description: Exact published installer URL
         required: true
-        default: https://neolocalai.isroot.in/downloads/Neo-Local-AI-2.0.0-Windows-x64-Setup.exe
+        default: https://getxenonai.pages.dev/downloads/Neo-Local-AI-2.0.0-Windows-x64-Setup.exe
         type: string
       installer_sha256:
         description: Expected SHA-256 from the reviewed installer build
