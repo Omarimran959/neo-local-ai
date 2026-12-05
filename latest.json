@@ -9,14 +9,14 @@
  "catalog_models": 24,
  "downloads": {
   "macos": {
-   "version": "2.1.0",
-   "date": "2026-12-04",
-   "file": "Neo-Local-AI-2.1.0-Mac.zip",
-   "sha256": "0f8368ec2c85f4dd6da1c038e6fc17b8851f5fd926a61a8191f1752afef7e25a",
-   "size": "22.7 MB",
+   "version": "2.2.0",
+   "date": "2026-12-05",
+   "file": "Neo-Local-AI-2.2.0-Mac.zip",
+   "sha256": "77b7233826e17fb469a61808e47b975efe9a10b88316ff57e6c367994c647d44",
+   "size": "23.2 MB",
    "kind": "ZIP",
-   "url": "https://getxenonai.pages.dev/downloads/Neo-Local-AI-2.1.0-Mac.zip",
-   "sha256_url": "https://getxenonai.pages.dev/downloads/Neo-Local-AI-2.1.0-Mac.zip.sha256"
+   "url": "https://getxenonai.pages.dev/downloads/Neo-Local-AI-2.2.0-Mac.zip",
+   "sha256_url": "https://getxenonai.pages.dev/downloads/Neo-Local-AI-2.2.0-Mac.zip.sha256"
   },
   "windows": {
    "version": "2.2.0",
@@ -43,7 +43,7 @@
     "Windows: new portable download built from the same source as the Mac app, including the Model Library and the download fix from 2.1.1."
    ],
    "models_added": [],
-   "builds": "Windows 2.2.0 setup and portable ZIP are published. The Mac app stays on 2.1.0 for now: it is code-signed and must be rebuilt and signed on a Mac."
+   "builds": "Windows 2.2.0 (setup + portable ZIP) and Mac 2.2.0 (Apple silicon ZIP) are published. The Mac app is locally signed, like 2.1.0."
   },
   {
    "version": "2.1.1",
