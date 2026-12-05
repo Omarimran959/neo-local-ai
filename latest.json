@@ -1,0 +1,181 @@
+{
+ "schema": 1,
+ "app": "Xenon Local AI",
+ "version": "2.2.0",
+ "release_date": "2026-12-05",
+ "download_page": "https://getxenonai.pages.dev/#download",
+ "changelog_page": "https://getxenonai.pages.dev/changelog/",
+ "catalog_url": "https://getxenonai.pages.dev/catalog.json",
+ "catalog_models": 24,
+ "downloads": {
+  "macos": {
+   "version": "2.1.0",
+   "date": "2026-12-04",
+   "file": "Neo-Local-AI-2.1.0-Mac.zip",
+   "sha256": "0f8368ec2c85f4dd6da1c038e6fc17b8851f5fd926a61a8191f1752afef7e25a",
+   "size": "22.7 MB",
+   "kind": "ZIP",
+   "url": "https://getxenonai.pages.dev/downloads/Neo-Local-AI-2.1.0-Mac.zip",
+   "sha256_url": "https://getxenonai.pages.dev/downloads/Neo-Local-AI-2.1.0-Mac.zip.sha256"
+  },
+  "windows": {
+   "version": "2.2.0",
+   "date": "2026-12-05",
+   "file": "Neo-Local-AI-2.2.0-Windows-x64-Setup.exe",
+   "sha256": "be33e1bb0d7e289962896da6f2293f90375e94f19cd6d79155975f14c46447cb",
+   "size": "24.1 MB",
+   "kind": "EXE setup",
+   "portable": "Neo-Local-AI-2.2.0-Windows-x64-preview.zip",
+   "url": "https://getxenonai.pages.dev/downloads/Neo-Local-AI-2.2.0-Windows-x64-Setup.exe",
+   "sha256_url": "https://getxenonai.pages.dev/downloads/Neo-Local-AI-2.2.0-Windows-x64-Setup.exe.sha256",
+   "portable_url": "https://getxenonai.pages.dev/downloads/Neo-Local-AI-2.2.0-Windows-x64-preview.zip"
+  }
+ },
+ "changelog": [
+  {
+   "version": "2.2.0",
+   "date": "2026-12-05",
+   "kind": "app",
+   "title": "Xenon AI name and a simpler assistant switch",
+   "changes": [
+    "The app is now called Xenon AI everywhere you see its name.",
+    "Chat, Code and Images are one compact switch at the top of the sidebar, without model names or extra captions.",
+    "Windows: new portable download built from the same source as the Mac app, including the Model Library and the download fix from 2.1.1."
+   ],
+   "models_added": [],
+   "builds": "Windows 2.2.0 setup and portable ZIP are published. The Mac app stays on 2.1.0 for now: it is code-signed and must be rebuilt and signed on a Mac."
+  },
+  {
+   "version": "2.1.1",
+   "date": "2026-12-05",
+   "kind": "models",
+   "title": "Model Library",
+   "changes": [
+    "Model Library: 24 free local models with Text, Vision and Image filters and a \"Fits my PC\" filter.",
+    "Every card shows download size, memory needed, context length and the model's license.",
+    "Reads your memory and graphics card and warns before a model that is a tight fit; models that cannot run are blocked.",
+    "Split models download as several verified files; Stable Diffusion XL installs straight into the Creative studio.",
+    "Optional update notice and live model list from getxenonai.pages.dev (no account, no tracking, can be turned off in Settings).",
+    "Windows: fixed downloads from the Model hub failing at the final integrity check."
+   ],
+   "models_added": [
+    {
+     "id": "qwen35-0.8b",
+     "name": "Qwen3.5 0.8B · Tiny"
+    },
+    {
+     "id": "qwen35-9b",
+     "name": "Qwen3.5 9B"
+    },
+    {
+     "id": "qwen35-27b",
+     "name": "Qwen3.5 27B"
+    },
+    {
+     "id": "qwen4-35b-a3b",
+     "name": "Qwen4 35B-A3B"
+    },
+    {
+     "id": "gemma4-e2b",
+     "name": "Gemma 4 E2B"
+    },
+    {
+     "id": "gemma4-e4b",
+     "name": "Gemma 4 E4B"
+    },
+    {
+     "id": "gemma4-12b",
+     "name": "Gemma 4 12B"
+    },
+    {
+     "id": "gemma4-26b-a4b",
+     "name": "Gemma 4 26B-A4B"
+    },
+    {
+     "id": "gemma4-31b",
+     "name": "Gemma 4 31B"
+    },
+    {
+     "id": "ministral3-3b",
+     "name": "Ministral 3 3B"
+    },
+    {
+     "id": "ministral3-8b",
+     "name": "Ministral 3 8B"
+    },
+    {
+     "id": "ministral3-14b",
+     "name": "Ministral 3 14B"
+    },
+    {
+     "id": "phi4-14b",
+     "name": "Phi-4 14B"
+    },
+    {
+     "id": "gpt-oss-20b",
+     "name": "gpt-oss 20B"
+    },
+    {
+     "id": "gpt-oss-120b",
+     "name": "gpt-oss 120B"
+    },
+    {
+     "id": "nemotron3-nano-4b",
+     "name": "Nemotron 3 Nano 4B"
+    },
+    {
+     "id": "nemotron3-nano-30b",
+     "name": "Nemotron 3 Nano 30B-A3B"
+    },
+    {
+     "id": "sdxl-base-1.0",
+     "name": "Stable Diffusion XL 1.0"
+    }
+   ],
+   "builds": "2.1.1 was a website-only release (live model list); its app changes ship in the 2.2.0 Windows build."
+  },
+  {
+   "version": "2.1.0",
+   "date": "2026-12-04",
+   "kind": "features",
+   "title": "Image generator and live replies",
+   "changes": [
+    "Free image generator in Creative studio: Stable Diffusion 1.5 with a 4-step Fast mode, installed from the app.",
+    "Replies stream in as they are written, with a Stop button.",
+    "Qwen3.5 2B joins the Model hub as the recommended picture model."
+   ],
+   "models_added": [
+    {
+     "id": "qwen35-vision",
+     "name": "Qwen3.5 2B · Sees pictures"
+    }
+   ],
+   "builds": "Mac only. There is no 2.1.0 Windows build."
+  },
+  {
+   "version": "2.0.0",
+   "date": "2026-10-04",
+   "kind": "major",
+   "title": "Neo Local AI 2",
+   "changes": [
+    "Three built-in assistants (Chat, Code, Images), projects, saved history, plugins and integrations.",
+    "Model hub with checksum-verified optional models.",
+    "First Windows release (guided setup and portable ZIP)."
+   ],
+   "models_added": [
+    {
+     "id": "qwen3-fast",
+     "name": "Qwen3 0.6B · Fast"
+    },
+    {
+     "id": "qwen3-plus",
+     "name": "Qwen3 4B · More depth"
+    },
+    {
+     "id": "qwen35-plus",
+     "name": "Qwen3.5 4B · Deeper answers"
+    }
+   ]
+  }
+ ]
+}

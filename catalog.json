@@ -1,0 +1,679 @@
+{
+ "schema": 1,
+ "generated_by": "tools/build_catalog.py",
+ "ram_estimate": {
+  "text": {
+   "factor": 1.15,
+   "overhead_gb": 0.6
+  },
+  "image": {
+   "factor": 1.25,
+   "overhead_gb": 1.5
+  }
+ },
+ "models": [
+  {
+   "id": "qwen35-vision",
+   "name": "Qwen3.5 2B · Sees pictures",
+   "maker": "Alibaba Qwen",
+   "type": "vision",
+   "recommended": true,
+   "prompt": "qwen35-vision",
+   "context": 262144,
+   "license": "Apache-2.0",
+   "verified": true,
+   "repository": "unsloth/Qwen3.5-2B-GGUF",
+   "revision": "f6d5376be1edb4d416d56da11e5397a961aca8ae",
+   "files": [
+    {
+     "filename": "Qwen3.5-2B-Q4_K_M.gguf",
+     "bytes": 1280835840,
+     "sha256": "aaf42c8b7c3cab2bf3d69c355048d4a0ee9973d48f16c731c0520ee914699223"
+    }
+   ],
+   "projector": {
+    "filename": "mmproj-F16.gguf",
+    "local": "Qwen3.5-2B-mmproj-F16.gguf",
+    "bytes": 668227264,
+    "sha256": "7035e9cb8d7c6a9681d07eef9a364783e86ea4cd73faab2eabb4f43a101830c7"
+   },
+   "ollama": "qwen3.5:2b",
+   "notes": "Recommended upgrade. Reads text in pictures and describes details far better than the starter picture model, and handles everyday chat well. Fits comfortably on 8 GB computers.",
+   "size_bytes": 1949063104,
+   "ramGB": 2.7,
+   "source": "https://huggingface.co/unsloth/Qwen3.5-2B-GGUF"
+  },
+  {
+   "id": "qwen3-fast",
+   "name": "Qwen3 0.6B · Fast",
+   "maker": "Alibaba Qwen",
+   "type": "text",
+   "prompt": "default",
+   "context": 32768,
+   "license": "Apache-2.0",
+   "verified": true,
+   "repository": "Qwen/Qwen3-0.6B-GGUF",
+   "revision": "23749fefcc72300e3a2ad315e1317431b06b590a",
+   "files": [
+    {
+     "filename": "Qwen3-0.6B-Q8_0.gguf",
+     "bytes": 639446688,
+     "sha256": "9465e63a22add5354d9bb4b99e90117043c7124007664907259bd16d043bb031"
+    }
+   ],
+   "notes": "A compact everyday assistant. Fast, with less depth than the larger models.",
+   "size_bytes": 639446688,
+   "ramGB": 1.3,
+   "source": "https://huggingface.co/Qwen/Qwen3-0.6B-GGUF"
+  },
+  {
+   "id": "qwen3-plus",
+   "name": "Qwen3 4B · More depth",
+   "maker": "Alibaba Qwen",
+   "type": "text",
+   "prompt": "default",
+   "context": 32768,
+   "license": "Apache-2.0",
+   "verified": true,
+   "repository": "Qwen/Qwen3-4B-GGUF",
+   "revision": "bc640142c66e1fdd12af0bd68f40445458f3869b",
+   "files": [
+    {
+     "filename": "Qwen3-4B-Q4_K_M.gguf",
+     "bytes": 2497280256,
+     "sha256": "7485fe6f11af29433bc51cab58009521f205840f5b4ae3a32fa7f92e8534fdf5"
+    }
+   ],
+   "notes": "A larger, slower assistant. Close other demanding apps on an 8 GB computer.",
+   "size_bytes": 2497280256,
+   "ramGB": 3.3,
+   "source": "https://huggingface.co/Qwen/Qwen3-4B-GGUF"
+  },
+  {
+   "id": "qwen35-plus",
+   "name": "Qwen3.5 4B · Deeper answers",
+   "maker": "Alibaba Qwen",
+   "type": "vision",
+   "prompt": "qwen35",
+   "context": 262144,
+   "license": "Apache-2.0",
+   "verified": true,
+   "repository": "unsloth/Qwen3.5-4B-GGUF",
+   "revision": "e87f176479d0855a907a41277aca2f8ee7a09523",
+   "files": [
+    {
+     "filename": "Qwen3.5-4B-Q4_K_M.gguf",
+     "bytes": 2740937888,
+     "sha256": "00fe7986ff5f6b463e62455821146049db6f9313603938a70800d1fb69ef11a4"
+    }
+   ],
+   "projector": {
+    "filename": "mmproj-F16.gguf",
+    "local": "Qwen3.5-4B-mmproj-F16.gguf",
+    "bytes": 672423616,
+    "sha256": "cd88edcf8d031894960bb0c9c5b9b7e1fea6ebee02b9f7ce925a00d12891f864"
+   },
+   "ollama": "qwen3.5:4b",
+   "notes": "The most capable small model for detailed explanations, writing and coding, and it can also look at pictures.",
+   "size_bytes": 3413361504,
+   "ramGB": 4.3,
+   "source": "https://huggingface.co/unsloth/Qwen3.5-4B-GGUF"
+  },
+  {
+   "id": "qwen35-0.8b",
+   "name": "Qwen3.5 0.8B · Tiny",
+   "maker": "Alibaba Qwen",
+   "type": "vision",
+   "prompt": "qwen35-vision",
+   "repository": "unsloth/Qwen3.5-0.8B-GGUF",
+   "ollama": "qwen3.5:0.8b",
+   "notes": "The smallest Qwen3.5. Very fast, light on memory, and can look at pictures. Best for quick, simple tasks.",
+   "revision": "6ab461498e2023f6e3c1baea90a8f0fe38ab64d0",
+   "license": "apache-2.0",
+   "license_url": "https://huggingface.co/Qwen/Qwen3.5-0.8B/blob/main/LICENSE",
+   "context": 262144,
+   "files": [
+    {
+     "filename": "Qwen3.5-0.8B-Q8_0.gguf",
+     "bytes": 811843840,
+     "sha256": "0ad885ffd4bb022fc4f0d33a3308fa108ef8613159d3b3a67e23abca056b7a6c"
+    }
+   ],
+   "projector": {
+    "filename": "mmproj-F16.gguf",
+    "local": "qwen35-0.8b-mmproj-F16.gguf",
+    "bytes": 204987232,
+    "sha256": "56e4c6cfe73b0c82e3e82bc518d7591997e61d81f723fc41a586f4fa69ea2453"
+   },
+   "verified": true,
+   "size_bytes": 1016831072,
+   "ramGB": 1.7,
+   "source": "https://huggingface.co/unsloth/Qwen3.5-0.8B-GGUF"
+  },
+  {
+   "id": "qwen35-9b",
+   "name": "Qwen3.5 9B",
+   "maker": "Alibaba Qwen",
+   "type": "vision",
+   "prompt": "qwen35-vision",
+   "repository": "unsloth/Qwen3.5-9B-GGUF",
+   "ollama": "qwen3.5:9b",
+   "notes": "Noticeably smarter than the 4B for writing, reasoning and code. Needs a 16 GB computer.",
+   "revision": "3885219b6810b007914f3a7950a8d1b469d598a5",
+   "license": "apache-2.0",
+   "license_url": "https://huggingface.co/Qwen/Qwen3.5-9B/blob/main/LICENSE",
+   "context": 262144,
+   "files": [
+    {
+     "filename": "Qwen3.5-9B-Q4_K_M.gguf",
+     "bytes": 5680522464,
+     "sha256": "03b74727a860a56338e042c4420bb3f04b2fec5734175f4cb9fa853daf52b7e8"
+    }
+   ],
+   "projector": {
+    "filename": "mmproj-F16.gguf",
+    "local": "qwen35-9b-mmproj-F16.gguf",
+    "bytes": 918166080,
+    "sha256": "f70dc3509053962b0d0d3ee8a7eacebf5d60aa560cad78254ae8698516ae029f"
+   },
+   "verified": true,
+   "size_bytes": 6598688544,
+   "ramGB": 7.7,
+   "source": "https://huggingface.co/unsloth/Qwen3.5-9B-GGUF"
+  },
+  {
+   "id": "qwen35-27b",
+   "name": "Qwen3.5 27B",
+   "maker": "Alibaba Qwen",
+   "type": "vision",
+   "prompt": "qwen35-vision",
+   "repository": "unsloth/Qwen3.5-27B-GGUF",
+   "ollama": "qwen3.5:27b",
+   "notes": "A large dense model for high-quality answers. Slow on most laptops; needs 32 GB of memory.",
+   "revision": "3221f178a6b842d04f1fb42f1c413534adcc0a6a",
+   "license": "apache-2.0",
+   "license_url": "https://huggingface.co/Qwen/Qwen3.5-27B/blob/main/LICENSE",
+   "context": 262144,
+   "files": [
+    {
+     "filename": "Qwen3.5-27B-Q4_K_M.gguf",
+     "bytes": 16740812704,
+     "sha256": "84b5f7f112156d63836a01a69dc3f11a6ba63b10a23b8ca7a7efaf52d5a2d806"
+    }
+   ],
+   "projector": {
+    "filename": "mmproj-F16.gguf",
+    "local": "qwen35-27b-mmproj-F16.gguf",
+    "bytes": 927607040,
+    "sha256": "458bc46d8f275866fde5d88c9c554d9d462a6e8e3a028090d9850e17ab6a1217"
+   },
+   "verified": true,
+   "size_bytes": 17668419744,
+   "ramGB": 19.5,
+   "source": "https://huggingface.co/unsloth/Qwen3.5-27B-GGUF"
+  },
+  {
+   "id": "qwen4-35b-a3b",
+   "name": "Qwen4 35B-A3B",
+   "maker": "Alibaba Qwen",
+   "type": "text",
+   "prompt": "qwen35",
+   "repository": "unsloth/Qwen4-35B-A3B-GGUF",
+   "ollama": "qwen4:35b-a3b",
+   "notes": "Mixture-of-experts: only about 3B parameters work per word, so it is faster than its size suggests, but all 35B must fit in memory. Downloads as two files. Ollama has no qwen4:35b tag; the matching tag is qwen4:35b-a3b.",
+   "revision": "85a51187d937d87d799be9a10fa30732ee31432c",
+   "license": "apache-2.0",
+   "context": 1048576,
+   "files": [
+    {
+     "filename": "UD-Q4_K_M/Qwen4-35B-A3B-UD-Q4_K_M-00001-of-00002.gguf",
+     "bytes": 23664328800,
+     "sha256": "e726deb276e49404c7f4c9f9b095755f658504fc7a2debd81c23f50be45f7d76"
+    },
+    {
+     "filename": "UD-Q4_K_M/Qwen4-35B-A3B-UD-Q4_K_M-00002-of-00002.gguf",
+     "bytes": 11520258240,
+     "sha256": "419b93856e79a6f2338160d98d3b6b75042c57786af92c3010405b7b808dc4b4"
+    }
+   ],
+   "verified": true,
+   "size_bytes": 35184587040,
+   "ramGB": 38.3,
+   "source": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF"
+  },
+  {
+   "id": "gemma4-e2b",
+   "name": "Gemma 4 E2B",
+   "maker": "Google",
+   "type": "vision",
+   "prompt": "default",
+   "repository": "unsloth/gemma-4-E2B-it-GGUF",
+   "ollama": "gemma4:e2b",
+   "notes": "Google's efficient small model for phones and laptops. Can look at pictures.",
+   "revision": "0314792d7f1f7e229411f620751375812bb9faf2",
+   "license": "apache-2.0",
+   "license_url": "https://ai.google.dev/gemma/docs/gemma_4_license",
+   "context": 131072,
+   "files": [
+    {
+     "filename": "gemma-4-E2B-it-Q4_K_M.gguf",
+     "bytes": 3106738272,
+     "sha256": "740185b21d22ceb83a11c3aa62ad5842ef32c70f6096d756bbee85a1e4ec34b8"
+    }
+   ],
+   "projector": {
+    "filename": "mmproj-F16.gguf",
+    "local": "gemma4-e2b-mmproj-F16.gguf",
+    "bytes": 985654080,
+    "sha256": "140be8d7849741f88c50757d529b84373ee8e27052cc2236855b537f4a8215fa"
+   },
+   "verified": true,
+   "size_bytes": 4092392352,
+   "ramGB": 5.0,
+   "source": "https://huggingface.co/unsloth/gemma-4-E2B-it-GGUF"
+  },
+  {
+   "id": "gemma4-e4b",
+   "name": "Gemma 4 E4B",
+   "maker": "Google",
+   "type": "vision",
+   "prompt": "default",
+   "repository": "unsloth/gemma-4-E4B-it-GGUF",
+   "ollama": "gemma4:e4b",
+   "notes": "A step up from E2B with better answers, still laptop-friendly. Can look at pictures.",
+   "revision": "bfc15c382204943c3a8fff0c750b94ae2364d7a3",
+   "license": "apache-2.0",
+   "license_url": "https://ai.google.dev/gemma/docs/gemma_4_license",
+   "context": 131072,
+   "files": [
+    {
+     "filename": "gemma-4-E4B-it-Q4_K_M.gguf",
+     "bytes": 4977171584,
+     "sha256": "85a896a047553e842f25297ee5b031d64ff30147d9c4af17b1e4b394cd1fab87"
+    }
+   ],
+   "projector": {
+    "filename": "mmproj-F16.gguf",
+    "local": "gemma4-e4b-mmproj-F16.gguf",
+    "bytes": 990372672,
+    "sha256": "ddf46c21d7078e95338cfc22306b19b276a29a5ad089023449dd54d4b6170a51"
+   },
+   "verified": true,
+   "size_bytes": 5967544256,
+   "ramGB": 7.0,
+   "source": "https://huggingface.co/unsloth/gemma-4-E4B-it-GGUF"
+  },
+  {
+   "id": "gemma4-12b",
+   "name": "Gemma 4 12B",
+   "maker": "Google",
+   "type": "vision",
+   "prompt": "default",
+   "repository": "unsloth/gemma-4-12b-it-GGUF",
+   "ollama": "gemma4:12b",
+   "notes": "A strong mid-size all-rounder with picture understanding. Needs about 16 GB of memory.",
+   "revision": "fc034cfff751157913579611efad8462ac1be606",
+   "license": "apache-2.0",
+   "license_url": "https://ai.google.dev/gemma/docs/gemma_4_license",
+   "context": 262144,
+   "files": [
+    {
+     "filename": "gemma-4-12b-it-Q4_K_M.gguf",
+     "bytes": 7121861440,
+     "sha256": "0a270ec9fe6b34f4a0d33992b6135117b484ebc4766ab76b51d4ae8c457e4c42"
+    }
+   ],
+   "projector": {
+    "filename": "mmproj-F16.gguf",
+    "local": "gemma4-12b-mmproj-F16.gguf",
+    "bytes": 175115840,
+    "sha256": "91f086971e56d7a7d8d39e271873fccdb49541bd259d6e02c401a4f1cb7a219e"
+   },
+   "verified": true,
+   "size_bytes": 7296977280,
+   "ramGB": 8.4,
+   "source": "https://huggingface.co/unsloth/gemma-4-12b-it-GGUF"
+  },
+  {
+   "id": "gemma4-26b-a4b",
+   "name": "Gemma 4 26B-A4B",
+   "maker": "Google",
+   "type": "vision",
+   "prompt": "default",
+   "repository": "unsloth/gemma-4-26B-A4B-it-GGUF",
+   "ollama": "gemma4:26b-a4b",
+   "notes": "Mixture-of-experts: fast for its size, but all of it must fit in memory.",
+   "revision": "c099eb48e663fd284577b04978a94ffccb261841",
+   "license": "apache-2.0",
+   "license_url": "https://ai.google.dev/gemma/docs/gemma_4_license",
+   "context": 262144,
+   "files": [
+    {
+     "filename": "gemma-4-26B-A4B-it-UD-Q4_K_M.gguf",
+     "bytes": 16947541728,
+     "sha256": "f2c28b3dc4776931ac6f879e11f203dec637ea0f14267a86ec8f6165f63f293f"
+    }
+   ],
+   "projector": {
+    "filename": "mmproj-F16.gguf",
+    "local": "gemma4-26b-a4b-mmproj-F16.gguf",
+    "bytes": 1193058784,
+    "sha256": "418a6d8723067cd712235facbbc5cba6c8fbbd413fc1292d2aace5a027d5a42f"
+   },
+   "verified": true,
+   "size_bytes": 18140600512,
+   "ramGB": 20.0,
+   "source": "https://huggingface.co/unsloth/gemma-4-26B-A4B-it-GGUF"
+  },
+  {
+   "id": "gemma4-31b",
+   "name": "Gemma 4 31B",
+   "maker": "Google",
+   "type": "vision",
+   "prompt": "default",
+   "repository": "unsloth/gemma-4-31B-it-GGUF",
+   "ollama": "gemma4:31b",
+   "notes": "Google's largest open Gemma 4. High quality, slow without a big GPU.",
+   "revision": "c1ac76e99d5513b141e8adde7288b85c3f9c32ec",
+   "license": "apache-2.0",
+   "license_url": "https://ai.google.dev/gemma/docs/gemma_4_license",
+   "context": 262144,
+   "files": [
+    {
+     "filename": "gemma-4-31B-it-Q4_K_M.gguf",
+     "bytes": 18323733440,
+     "sha256": "38bd64c852c4b460434cc7162fa9bdcf242faf86502581a754cb72956bb17f84"
+    }
+   ],
+   "projector": {
+    "filename": "mmproj-F16.gguf",
+    "local": "gemma4-31b-mmproj-F16.gguf",
+    "bytes": 1198957024,
+    "sha256": "6edcca228213c28d3567a35d22f849eea52d8360875093851959adf5d2f270eb"
+   },
+   "verified": true,
+   "size_bytes": 19522690464,
+   "ramGB": 21.5,
+   "source": "https://huggingface.co/unsloth/gemma-4-31B-it-GGUF"
+  },
+  {
+   "id": "ministral3-3b",
+   "name": "Ministral 3 3B",
+   "maker": "Mistral AI",
+   "type": "vision",
+   "prompt": "default",
+   "repository": "unsloth/Ministral-3-3B-Instruct-2512-GGUF",
+   "ollama": "ministral-3:3b",
+   "notes": "Mistral's small edge model. Quick everyday help; can look at pictures.",
+   "revision": "7564922f37fa5bbb62b87f09a55c12f1f91d7a6a",
+   "license": "apache-2.0",
+   "context": 262144,
+   "files": [
+    {
+     "filename": "Ministral-3-3B-Instruct-2512-Q4_K_M.gguf",
+     "bytes": 2146497824,
+     "sha256": "fd46fc371ff0509bfa8657ac956b7de8534d7d9baaa4947975c0648c3aa397f4"
+    }
+   ],
+   "projector": {
+    "filename": "mmproj-F16.gguf",
+    "local": "ministral3-3b-mmproj-F16.gguf",
+    "bytes": 840296608,
+    "sha256": "5ddb0f568242657aa527c6dadafd5d0fd55438d68d7b40830dc502b8d7231b88"
+   },
+   "verified": true,
+   "size_bytes": 2986794432,
+   "ramGB": 3.8,
+   "source": "https://huggingface.co/unsloth/Ministral-3-3B-Instruct-2512-GGUF"
+  },
+  {
+   "id": "ministral3-8b",
+   "name": "Ministral 3 8B",
+   "maker": "Mistral AI",
+   "type": "vision",
+   "prompt": "default",
+   "repository": "unsloth/Ministral-3-8B-Instruct-2512-GGUF",
+   "ollama": "ministral-3:8b",
+   "notes": "A balanced mid-size model from Mistral with picture understanding.",
+   "revision": "3731507ec3e867db16d620f73e14d689125758f4",
+   "license": "apache-2.0",
+   "context": 262144,
+   "files": [
+    {
+     "filename": "Ministral-3-8B-Instruct-2512-Q4_K_M.gguf",
+     "bytes": 5198386720,
+     "sha256": "5dbc3647eb563b9f8d3c70ec3d906cce84b86bb35c5e0b8a36e7df3937ab7174"
+    }
+   ],
+   "projector": {
+    "filename": "mmproj-F16.gguf",
+    "local": "ministral3-8b-mmproj-F16.gguf",
+    "bytes": 857077920,
+    "sha256": "35f84351450a8935b4bb8f683c123f9a4949699baaf9e206db7816cd7b78f74d"
+   },
+   "verified": true,
+   "size_bytes": 6055464640,
+   "ramGB": 7.1,
+   "source": "https://huggingface.co/unsloth/Ministral-3-8B-Instruct-2512-GGUF"
+  },
+  {
+   "id": "ministral3-14b",
+   "name": "Ministral 3 14B",
+   "maker": "Mistral AI",
+   "type": "vision",
+   "prompt": "default",
+   "repository": "unsloth/Ministral-3-14B-Instruct-2512-GGUF",
+   "ollama": "ministral-3:14b",
+   "notes": "The largest Ministral 3. Better reasoning and writing; needs about 16 GB.",
+   "revision": "9b948841b705cc11285ff274b84ba6c885908b19",
+   "license": "apache-2.0",
+   "context": 262144,
+   "files": [
+    {
+     "filename": "Ministral-3-14B-Instruct-2512-Q4_K_M.gguf",
+     "bytes": 8239067840,
+     "sha256": "76ce697c065f2e40f1e8e958118b02cab38e2c10a6015f7d7908036a292dc8c8"
+    }
+   ],
+   "projector": {
+    "filename": "mmproj-F16.gguf",
+    "local": "ministral3-14b-mmproj-F16.gguf",
+    "bytes": 878053536,
+    "sha256": "b0d2d17d39fa1fff5c1177b672c351cac55fb15b9794f03a8a551df185bffc10"
+   },
+   "verified": true,
+   "size_bytes": 9117121376,
+   "ramGB": 10.4,
+   "source": "https://huggingface.co/unsloth/Ministral-3-14B-Instruct-2512-GGUF"
+  },
+  {
+   "id": "phi4-14b",
+   "name": "Phi-4 14B",
+   "maker": "Microsoft",
+   "type": "text",
+   "prompt": "default",
+   "repository": "unsloth/phi-4-GGUF",
+   "ollama": "phi4:14b",
+   "notes": "Strong at maths and step-by-step reasoning. Text only.",
+   "revision": "5110b7771e8166d5530e73346a15aea096a8cb99",
+   "license": "mit",
+   "license_url": "https://huggingface.co/microsoft/phi-4/resolve/main/LICENSE",
+   "context": 16384,
+   "files": [
+    {
+     "filename": "phi-4-Q4_K_M.gguf",
+     "bytes": 8890306112,
+     "sha256": "01e1f25b3e6931054c6c2227b06f4969828434eebc299e8e171f55dab6814485"
+    }
+   ],
+   "verified": true,
+   "size_bytes": 8890306112,
+   "ramGB": 10.1,
+   "source": "https://huggingface.co/unsloth/phi-4-GGUF"
+  },
+  {
+   "id": "gpt-oss-20b",
+   "name": "gpt-oss 20B",
+   "maker": "OpenAI",
+   "type": "text",
+   "prompt": "default",
+   "repository": "unsloth/gpt-oss-20b-GGUF",
+   "ollama": "gpt-oss:20b",
+   "notes": "OpenAI's open-weight reasoning model. Mixture-of-experts, runs on 16 GB machines.",
+   "revision": "d449b42d93e1c2c7bda5312f5c25c8fb91dfa9b4",
+   "license": "apache-2.0",
+   "context": 131072,
+   "files": [
+    {
+     "filename": "gpt-oss-20b-Q4_K_M.gguf",
+     "bytes": 11624759488,
+     "sha256": "c27536640e410032865dc68781d80a08b98f8db5e93575919af8ccc0568aeb4f"
+    }
+   ],
+   "verified": true,
+   "size_bytes": 11624759488,
+   "ramGB": 13.1,
+   "source": "https://huggingface.co/unsloth/gpt-oss-20b-GGUF"
+  },
+  {
+   "id": "gpt-oss-120b",
+   "name": "gpt-oss 120B",
+   "maker": "OpenAI",
+   "type": "text",
+   "prompt": "default",
+   "repository": "unsloth/gpt-oss-120b-GGUF",
+   "ollama": "gpt-oss:120b",
+   "notes": "Very large. Only for workstations with 64 GB+ of memory. Downloads as several files.",
+   "revision": "ff1a82da6ad466e32284fa3d2b86694db3204789",
+   "license": "apache-2.0",
+   "context": 131072,
+   "files": [
+    {
+     "filename": "Q4_K_M/gpt-oss-120b-Q4_K_M-00001-of-00002.gguf",
+     "bytes": 49630904192,
+     "sha256": "b1d7474caa92717b8a7f75e3c1d1006eb40f3bd3591522e5a2b095f36b12757d"
+    },
+    {
+     "filename": "Q4_K_M/gpt-oss-120b-Q4_K_M-00002-of-00002.gguf",
+     "bytes": 13137819360,
+     "sha256": "b7cc4f7dd8dfd252900d79ab462abc0ad4bf06e4bcf0e59e491b6625bfee36e6"
+    }
+   ],
+   "verified": true,
+   "size_bytes": 62768723552,
+   "ramGB": 67.8,
+   "source": "https://huggingface.co/unsloth/gpt-oss-120b-GGUF"
+  },
+  {
+   "id": "nemotron3-nano-4b",
+   "name": "Nemotron 3 Nano 4B",
+   "maker": "NVIDIA",
+   "type": "text",
+   "prompt": "default",
+   "repository": "unsloth/NVIDIA-Nemotron-3-Nano-4B-GGUF",
+   "ollama": "nemotron-3-nano:4b",
+   "notes": "NVIDIA's small reasoning model. Text only.",
+   "revision": "8e81be55c5aa3d63bb82b6ceec62d50805d9e1bb",
+   "license": "nvidia-nemotron-open-model-license",
+   "license_url": "https://www.nvidia.com/en-us/agreements/enterprise-software/nvidia-nemotron-open-model-license/",
+   "context": 1048576,
+   "files": [
+    {
+     "filename": "NVIDIA-Nemotron-3-Nano-4B-Q4_K_M.gguf",
+     "bytes": 2900295712,
+     "sha256": "e515c9ceb10ae503db22a201fade92167f757510d1247a65987f8b6ae9e296e7"
+    }
+   ],
+   "verified": true,
+   "size_bytes": 2900295712,
+   "ramGB": 3.7,
+   "source": "https://huggingface.co/unsloth/NVIDIA-Nemotron-3-Nano-4B-GGUF"
+  },
+  {
+   "id": "nemotron3-nano-30b",
+   "name": "Nemotron 3 Nano 30B-A3B",
+   "maker": "NVIDIA",
+   "type": "text",
+   "prompt": "default",
+   "repository": "unsloth/Nemotron-3-Nano-30B-A3B-GGUF",
+   "ollama": "nemotron-3-nano:30b",
+   "notes": "Mixture-of-experts reasoning model: fast for its size, but needs about 24 GB of memory.",
+   "revision": "9ad8b366c308f931b2a96b9306f0b41aef9cd405",
+   "license": "nvidia-open-model-license",
+   "license_url": "https://www.nvidia.com/en-us/agreements/enterprise-software/nvidia-open-model-license/",
+   "context": 1048576,
+   "files": [
+    {
+     "filename": "Nemotron-3-Nano-30B-A3B-Q4_K_M.gguf",
+     "bytes": 24574373664,
+     "sha256": "0e7f6e51fdd9039928749d07eed9e846dbfd97681646544c5406bcdd788e5940"
+    }
+   ],
+   "verified": true,
+   "size_bytes": 24574373664,
+   "ramGB": 26.9,
+   "source": "https://huggingface.co/unsloth/Nemotron-3-Nano-30B-A3B-GGUF"
+  },
+  {
+   "id": "sdxl-base-1.0",
+   "name": "Stable Diffusion XL 1.0",
+   "maker": "Stability AI",
+   "type": "image",
+   "engine": "comfyui",
+   "repository": "stabilityai/stable-diffusion-xl-base-1.0",
+   "context": null,
+   "notes": "Higher-quality pictures than the starter Stable Diffusion 1.5. Runs in the Creative studio after the image engine is installed. Slow on the processor.",
+   "revision": "462165984030d82259a11f4367a4eed129e94a7b",
+   "license": "openrail++",
+   "files": [
+    {
+     "filename": "sd_xl_base_1.0.safetensors",
+     "bytes": 6938078334,
+     "sha256": "31e35c80fc4829d14f90153f4c74cd59c90b779f6afe05a74cd6120b893f7e5b"
+    }
+   ],
+   "verified": true,
+   "size_bytes": 6938078334,
+   "ramGB": 9.6,
+   "source": "https://huggingface.co/stabilityai/stable-diffusion-xl-base-1.0"
+  },
+  {
+   "id": "flux1-schnell",
+   "name": "FLUX.1 schnell",
+   "maker": "Black Forest Labs",
+   "type": "image",
+   "engine": "comfyui",
+   "repository": "black-forest-labs/FLUX.1-schnell",
+   "license": "Apache-2.0",
+   "context": null,
+   "verified": false,
+   "runnable": false,
+   "size_bytes": 17235000000,
+   "size_estimate": true,
+   "reason": "The official repository is gated (needs a Hugging Face sign-in), and the Creative studio's image settings do not support FLUX yet.",
+   "notes": "Fast, high-quality image model. Listed for reference; not downloadable in Xenon yet.",
+   "ramGB": 21.6,
+   "source": "https://huggingface.co/black-forest-labs/FLUX.1-schnell"
+  },
+  {
+   "id": "pixart-sigma",
+   "name": "PixArt-Sigma XL 1024",
+   "maker": "PixArt-alpha",
+   "type": "image",
+   "engine": "comfyui",
+   "repository": "PixArt-alpha/PixArt-Sigma-XL-2-1024-MS",
+   "license": "openrail++",
+   "context": null,
+   "verified": false,
+   "runnable": false,
+   "size_bytes": 21500000000,
+   "size_estimate": true,
+   "reason": "Published only in multi-folder diffusers format with a large T5 text encoder; the Creative studio cannot load it yet.",
+   "notes": "High-resolution image model. Listed for reference; not downloadable in Xenon yet.",
+   "ramGB": 26.5,
+   "source": "https://huggingface.co/PixArt-alpha/PixArt-Sigma-XL-2-1024-MS"
+  }
+ ],
+ "catalog_version": "2.2.0",
+ "catalog_date": "2026-12-05"
+}
