@@ -1,1 +1,2 @@
-be33e1bb0d7e289962896da6f2293f90375e94f19cd6d79155975f14c46447cb  Neo-Local-AI-2.2.0-Windows-x64-Setup.exe88eb220204b60cf5651ff2347d47db0951841d1c85a6eb0ae5b5dd1a70f0283a  Neo-Local-AI-2.2.0-Windows-x64-preview.zip
+be33e1bb0d7e289962896da6f2293f90375e94f19cd6d79155975f14c46447cb  Neo-Local-AI-2.2.0-Windows-x64-Setup.exe
+88eb220204b60cf5651ff2347d47db0951841d1c85a6eb0ae5b5dd1a70f0283a  Neo-Local-AI-2.2.0-Windows-x64-preview.zip
