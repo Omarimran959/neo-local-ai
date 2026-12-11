@@ -1,0 +1,75 @@
++ sw_vers
+ProductName:		macOS
+ProductVersion:		26.7.3
+BuildVersion:		25G342
++ uname -m
+arm64
++ git show origin/xenon-ai-cloudflare:downloads/Neo-Local-AI-2.2.0-Mac.zip
++ shasum -a 256 /tmp/in.zip
+77b7233826e17fb469a61808e47b975efe9a10b88316ff57e6c367994c647d44  /tmp/in.zip
++ D=dmg-test/Neo-Local-AI-2.2.0-Mac.dmg
++ shasum -a 256 dmg-test/Neo-Local-AI-2.2.0-Mac.dmg
+b73bfe3ec8cda13e9ae920c2e619c48d1dbed8f0bc517ca4e737d22b73e3d1c5  dmg-test/Neo-Local-AI-2.2.0-Mac.dmg
++ head -60
++ hdiutil imageinfo dmg-test/Neo-Local-AI-2.2.0-Mac.dmg
+Format Description: UDIF read-only compressed (zlib)
+Class Name: CUDIFDiskImage
+Checksum Type: CRC32
+Size Information:
+	CUDIFEncoding-bytes-total: 22408983
+	Total Empty Bytes: 4456448
+	Sector Count: 130320
+	Total Bytes: 66723840
+	CUDIFEncoding-bytes-wasted: 0
+	Total Non-Empty Bytes: 62267392
+	Compressed Ratio: 0.35987863439021184
+	CUDIFEncoding-bytes-in-use: 22408983
+	Compressed Bytes: 22408983
+Checksum Value: $4697E516
+Segments:
+	0: /Users/runner/work/neo-local-ai/neo-local-ai/dmg-test/Neo-Local-AI-2.2.0-Mac.dmg
+Partition Information:
+	-1:
+		Name: whole disk (Apple_HFS : 0)
+		Partition Number: -1
+		Checksum Type: CRC32
+		Checksum Value: $468AB52B
+Format: UDZO
+Backing Store Information:
+	URL: file:///Users/runner/work/neo-local-ai/neo-local-ai/dmg-test/Neo-Local-AI-2.2.0-Mac.dmg
+	Name: Neo-Local-AI-2.2.0-Mac.dmg
+	Class Name: CUDIFEncoding
+	Backing Store Information:
+		URL: file:///Users/runner/work/neo-local-ai/neo-local-ai/dmg-test/Neo-Local-AI-2.2.0-Mac.dmg
+		Name: Neo-Local-AI-2.2.0-Mac.dmg
+		Class Name: CBSDBackingStore
+partitions:
+	partition-scheme: none
+	block-size: 512
+	appendable: true
+	partitions:
+		0:
+			partition-name: whole disk
+			partition-start: 0
+			partition-synthesized: true
+			partition-length: 130320
+			partition-hint: Apple_HFS
+			partition-filesystems:
+				HFS+: 
+	burnable: true
+udif-ordered-chunks: true
+Properties:
+	Encrypted: false
+	Kernel Compatible: true
+	Checksummed: true
+	Software License Agreement: false
+	Partitioned: false
+	Compressed: true
+Resize limits (per hdiutil resize -limits):
+124320	130320	130320
++ hdiutil verify dmg-test/Neo-Local-AI-2.2.0-Mac.dmg
+Checksumming whole disk (Apple_HFS : 0)…
+          whole disk (Apple_HFS : 0): calculated CRC32 $DD675761, expected   CRC32 $468AB52B
+calculated CRC32 $77ADF9A0, expected   CRC32 $4697E516
+hdiutil: verify: checksum of "dmg-test/Neo-Local-AI-2.2.0-Mac.dmg" is INVALID
+hdiutil: verify failed - invalid checksum
