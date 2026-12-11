@@ -1,0 +1,61 @@
+name: Test Mac DMG on a real Mac
+on:
+  push:
+    branches: [claude/project-thread-jafprx]
+    paths: ["dmg-test/**", ".github/workflows/dmg-test.yml"]
+permissions:
+  contents: write
+jobs:
+  test:
+    runs-on: macos-latest
+    steps:
+      - uses: actions/checkout@v4
+        with: { fetch-depth: 0 }
+      - name: Test
+        run: |
+          set -x
+          exec > >(tee dmg-test/result.txt) 2>&1
+          sw_vers; uname -m
+          git show origin/xenon-ai-cloudflare:downloads/Neo-Local-AI-2.2.0-Mac.zip > /tmp/in.zip
+          shasum -a 256 /tmp/in.zip
+          D=dmg-test/Neo-Local-AI-2.2.0-Mac.dmg
+          shasum -a 256 $D
+          hdiutil imageinfo $D | head -60
+          hdiutil verify $D; echo "VERIFY_EXIT=$?"
+          hdiutil attach -nobrowse -readonly -mountpoint /tmp/mnt $D; echo "ATTACH_EXIT=$?"
+          ls -la /tmp/mnt
+          diskutil info /tmp/mnt | egrep "File System|Volume Name|Device Node|Read-Only"
+          DEV=$(diskutil info /tmp/mnt | awk '/Device Node/{print $3}')
+          mkdir /tmp/ref && ditto -x -k /tmp/in.zip /tmp/ref
+          diff -r --no-dereference "/tmp/ref/Xenon AI.app" "/tmp/mnt/Xenon AI.app"; echo "DIFF_EXIT=$?"
+          (cd /tmp/ref && find . -exec stat -f '%Sp %N' {} + | sort) > /tmp/a.txt
+          (cd /tmp/mnt && find "./Xenon AI.app" -exec stat -f '%Sp %N' {} + | sort) > /tmp/b.txt
+          diff /tmp/a.txt /tmp/b.txt; echo "MODES_EXIT=$?"
+          readlink /tmp/mnt/Applications
+          codesign --verify --deep --strict --verbose=2 "/tmp/ref/Xenon AI.app"; echo "CODESIGN_REF_EXIT=$?"
+          codesign --verify --deep --strict --verbose=2 "/tmp/mnt/Xenon AI.app"; echo "CODESIGN_DMG_EXIT=$?"
+          cp -R "/tmp/mnt/Xenon AI.app" /tmp/copied.app && codesign --verify --deep --strict /tmp/copied.app; echo "COPY_EXIT=$?"
+          hdiutil detach /tmp/mnt
+          ATT=$(hdiutil attach -nomount -readonly $D | head -1 | awk '{print $1}')
+          sudo fsck_hfs -fn $ATT; echo "FSCK_EXIT=$?"
+          hdiutil detach $ATT
+          # reference image made by hdiutil itself, for comparing structure
+          hdiutil create -layout NONE -fs HFS+ -format UDZO -srcfolder "/tmp/ref" -volname "Xenon AI" /tmp/refimg.dmg
+          python3 - <<'PY'
+          import plistlib,struct
+          for p in ["/tmp/refimg.dmg","dmg-test/Neo-Local-AI-2.2.0-Mac.dmg"]:
+              r=open(p,"rb").read(); k=r[-512:]
+              xo,xl=struct.unpack_from(">QQ",k,216)
+              pl=plistlib.loads(r[xo:xo+xl])
+              print(p, "koly ver/flags", struct.unpack_from(">III",k,4), "variant", struct.unpack_from(">I",k,488))
+              for key,v in pl["resource-fork"].items():
+                  for e in v:
+                      d=e.get("Data",b"")
+                      print(" ",key,{a:b for a,b in e.items() if a!="Data"}, d[:4], struct.unpack_from(">IQQQII",d,4) if d[:4]==b"mish" else len(d))
+          PY
+          true
+      - name: Save result
+        if: always()
+        run: |
+          git config user.name "github-actions"; git config user.email "github-actions@users.noreply.github.com"
+          git add dmg-test/result.txt && git commit -m "DMG test result [skip ci]" && git push origin HEAD:claude/project-thread-jafprx
