@@ -36,7 +36,7 @@ jobs:
           codesign --verify --deep --strict --verbose=2 "/tmp/mnt/Xenon AI.app"; echo "CODESIGN_DMG_EXIT=$?"
           cp -R "/tmp/mnt/Xenon AI.app" /tmp/copied.app && codesign --verify --deep --strict /tmp/copied.app; echo "COPY_EXIT=$?"
           hdiutil detach /tmp/mnt
-          ATT=$(hdiutil attach -nomount -readonly $D | head -1 | awk '{print $1}')
+          ATT=$(hdiutil attach -nomount -readonly $D | grep -o '/dev/disk[0-9]*' | head -1)
           sudo fsck_hfs -fn $ATT; echo "FSCK_EXIT=$?"
           hdiutil detach $ATT
           # reference image made by hdiutil itself, for comparing structure

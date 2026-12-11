@@ -365,13 +365,13 @@ def build_udzo(disk: bytes, name: str) -> bytes:
     chunks.append(struct.pack(">IIQQQQ", 0xFFFFFFFF, 0, sectors, 0, len(out), 0))
     data_crc = zlib.crc32(out)
 
-    mish = (struct.pack(">4sIQQQII", b"mish", 1, 0, sectors, 0, CHUNK_SECTORS + 8, 0) + b"\0" * 24
+    mish = (struct.pack(">4sIQQQII", b"mish", 1, 0, sectors, 0, CHUNK_SECTORS + 8, 0xFFFFFFFE) + b"\0" * 24
             + checksum(disk_crc) + struct.pack(">I", len(chunks)) + b"".join(chunks))
     plist = plistlib.dumps({"resource-fork": {"blkx": [{
         "Attributes": "0x0050",
         "CFName": f"whole disk ({name} : 0)",
         "Data": mish,
-        "ID": "-1",
+        "ID": "0",
         "Name": f"whole disk ({name} : 0)",
     }]}}, fmt=plistlib.FMT_XML)
     xml_off = len(out)
@@ -383,7 +383,7 @@ def build_udzo(disk: bytes, name: str) -> bytes:
     koly[80:216] = checksum(data_crc)
     struct.pack_into(">QQ", koly, 216, xml_off, len(plist))
     koly[352:488] = checksum(master)
-    struct.pack_into(">IQ", koly, 488, 1, sectors)
+    struct.pack_into(">IQ", koly, 488, 2, sectors)
     return bytes(out + koly)
 
 
