@@ -351,18 +351,19 @@ def build_udzo(disk: bytes, name: str) -> bytes:
     sectors = len(disk) // SECTOR
     out = bytearray()
     chunks = []
+    disk_crc = 0                 # CRC32 of the stored (non-ignored) chunks, as hdiutil computes it
     for s in range(0, sectors, CHUNK_SECTORS):
         n = min(CHUNK_SECTORS, sectors - s)
         raw = disk[s * SECTOR:(s + n) * SECTOR]
         if raw.count(0) == len(raw):
             chunks.append(struct.pack(">IIQQQQ", 0x00000002, 0, s, n, len(out), 0))
             continue
+        disk_crc = zlib.crc32(raw, disk_crc)
         comp = zlib.compress(raw, 9)
         chunks.append(struct.pack(">IIQQQQ", 0x80000005, 0, s, n, len(out), len(comp)))
         out += comp
     chunks.append(struct.pack(">IIQQQQ", 0xFFFFFFFF, 0, sectors, 0, len(out), 0))
     data_crc = zlib.crc32(out)
-    disk_crc = zlib.crc32(disk)
 
     mish = (struct.pack(">4sIQQQII", b"mish", 1, 0, sectors, 0, CHUNK_SECTORS + 8, 0) + b"\0" * 24
             + checksum(disk_crc) + struct.pack(">I", len(chunks)) + b"".join(chunks))

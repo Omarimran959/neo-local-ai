@@ -38,6 +38,7 @@ def read_udif(path):
         base, count = struct.unpack_from(">QQ", m, 8)
         n = struct.unpack_from(">I", m, 200)[0]
         crc = struct.unpack_from(">I", m, 72)[0]
+        got = 0
         for i in range(n):
             t, _, s, c, off, ln = struct.unpack_from(">IIQQQQ", m, 204 + 40 * i)
             if t == 0xFFFFFFFF:
@@ -47,9 +48,10 @@ def read_udif(path):
                 if len(d) != c * 512:
                     fail("chunk size")
                 disk[(base + s) * 512:(base + s + c) * 512] = d
+                got = zlib.crc32(d, got)
             elif t not in (0, 2):
                 fail(f"chunk type {t:#x}")
-        if zlib.crc32(disk[base * 512:(base + count) * 512]) != crc:
+        if got != crc:
             fail("blkx checksum")
     return bytes(disk)
 

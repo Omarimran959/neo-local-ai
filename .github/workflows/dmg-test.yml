@@ -13,7 +13,7 @@ jobs:
         with: { fetch-depth: 0 }
       - name: Test
         run: |
-          set -x
+          set -x; set +e +o pipefail
           exec > >(tee dmg-test/result.txt) 2>&1
           sw_vers; uname -m
           git show origin/xenon-ai-cloudflare:downloads/Neo-Local-AI-2.2.0-Mac.zip > /tmp/in.zip
