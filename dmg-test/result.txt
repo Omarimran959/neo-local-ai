@@ -9,23 +9,23 @@ arm64
 77b7233826e17fb469a61808e47b975efe9a10b88316ff57e6c367994c647d44  /tmp/in.zip
 + D=dmg-test/Neo-Local-AI-2.2.0-Mac.dmg
 + shasum -a 256 dmg-test/Neo-Local-AI-2.2.0-Mac.dmg
-b73bfe3ec8cda13e9ae920c2e619c48d1dbed8f0bc517ca4e737d22b73e3d1c5  dmg-test/Neo-Local-AI-2.2.0-Mac.dmg
-+ head -60
+1fa69f5e172b3f25f55475de6ca6e50b4560bd622ec1033825b9be8c032dfce7  dmg-test/Neo-Local-AI-2.2.0-Mac.dmg
 + hdiutil imageinfo dmg-test/Neo-Local-AI-2.2.0-Mac.dmg
++ head -60
 Format Description: UDIF read-only compressed (zlib)
 Class Name: CUDIFDiskImage
 Checksum Type: CRC32
 Size Information:
-	CUDIFEncoding-bytes-total: 22408983
+	CUDIFEncoding-bytes-total: 22408982
 	Total Empty Bytes: 4456448
 	Sector Count: 130320
 	Total Bytes: 66723840
 	CUDIFEncoding-bytes-wasted: 0
 	Total Non-Empty Bytes: 62267392
 	Compressed Ratio: 0.35987863439021184
-	CUDIFEncoding-bytes-in-use: 22408983
-	Compressed Bytes: 22408983
-Checksum Value: $4697E516
+	CUDIFEncoding-bytes-in-use: 22408982
+	Compressed Bytes: 22408982
+Checksum Value: $AA5161C7
 Segments:
 	0: /Users/runner/work/neo-local-ai/neo-local-ai/dmg-test/Neo-Local-AI-2.2.0-Mac.dmg
 Partition Information:
@@ -33,7 +33,7 @@ Partition Information:
 		Name: whole disk (Apple_HFS : 0)
 		Partition Number: -1
 		Checksum Type: CRC32
-		Checksum Value: $468AB52B
+		Checksum Value: $41E7B00A
 Format: UDZO
 Backing Store Information:
 	URL: file:///Users/runner/work/neo-local-ai/neo-local-ai/dmg-test/Neo-Local-AI-2.2.0-Mac.dmg
@@ -69,7 +69,129 @@ Resize limits (per hdiutil resize -limits):
 124320	130320	130320
 + hdiutil verify dmg-test/Neo-Local-AI-2.2.0-Mac.dmg
 Checksumming whole disk (Apple_HFS : 0)…
-          whole disk (Apple_HFS : 0): calculated CRC32 $DD675761, expected   CRC32 $468AB52B
-calculated CRC32 $77ADF9A0, expected   CRC32 $4697E516
-hdiutil: verify: checksum of "dmg-test/Neo-Local-AI-2.2.0-Mac.dmg" is INVALID
-hdiutil: verify failed - invalid checksum
+          whole disk (Apple_HFS : 0): verified   CRC32 $41E7B00A
+verified   CRC32 $AA5161C7
+hdiutil: verify: checksum of "dmg-test/Neo-Local-AI-2.2.0-Mac.dmg" is VALID
++ echo VERIFY_EXIT=0
+VERIFY_EXIT=0
++ hdiutil attach -nobrowse -readonly -mountpoint /tmp/mnt dmg-test/Neo-Local-AI-2.2.0-Mac.dmg
+expected   CRC32 $AA5161C7
+/dev/disk7          	                               	/private/tmp/mnt
++ echo ATTACH_EXIT=0
+ATTACH_EXIT=0
++ ls -la /tmp/mnt
+total 16
+drwxr-xr-x  5 runner  staff   170 Dec 11 14:00 .
+drwxrwxrwt  4 root    wheel   128 Dec 11 14:00 ..
+lrwxr-xr-x  1 runner  staff    13 Dec 11 14:00 Applications -> /Applications
+-rw-r--r--  1 runner  staff  1910 Dec  5 12:00 Read me.txt
+drwxr-xr-x  3 runner  staff   102 Dec  5 12:00 Xenon AI.app
++ diskutil info /tmp/mnt
++ egrep 'File System|Volume Name|Device Node|Read-Only'
+   Device Node:               /dev/disk7
+   Volume Name:               Xenon AI
+   File System Personality:   HFS+
+   Media Read-Only:           Yes
+   Volume Read-Only:          Yes (read-only mount flag set)
+++ diskutil info /tmp/mnt
+++ awk '/Device Node/{print $3}'
++ DEV=/dev/disk7
++ mkdir /tmp/ref
++ ditto -x -k /tmp/in.zip /tmp/ref
++ diff -r --no-dereference '/tmp/ref/Xenon AI.app' '/tmp/mnt/Xenon AI.app'
++ echo DIFF_EXIT=0
+DIFF_EXIT=0
++ cd /tmp/ref
++ find . -exec stat -f '%Sp %N' '{}' +
++ sort
++ cd /tmp/mnt
++ find './Xenon AI.app' -exec stat -f '%Sp %N' '{}' +
++ sort
++ diff /tmp/a.txt /tmp/b.txt
+1d0
+< -rw-r--r-- ./Read me.txt
+659d657
+< drwxr-xr-x .
+734,753c732,751
+< lrwxr-xr-x ./Xenon AI.app/Contents/Resources/backend/runtime/libggml-base.0.dylib
+< lrwxr-xr-x ./Xenon AI.app/Contents/Resources/backend/runtime/libggml-base.dylib
+< lrwxr-xr-x ./Xenon AI.app/Contents/Resources/backend/runtime/libggml-blas.0.dylib
+< lrwxr-xr-x ./Xenon AI.app/Contents/Resources/backend/runtime/libggml-blas.dylib
+< lrwxr-xr-x ./Xenon AI.app/Contents/Resources/backend/runtime/libggml-cpu.0.dylib
+< lrwxr-xr-x ./Xenon AI.app/Contents/Resources/backend/runtime/libggml-cpu.dylib
+< lrwxr-xr-x ./Xenon AI.app/Contents/Resources/backend/runtime/libggml-metal.0.dylib
+< lrwxr-xr-x ./Xenon AI.app/Contents/Resources/backend/runtime/libggml-metal.dylib
+< lrwxr-xr-x ./Xenon AI.app/Contents/Resources/backend/runtime/libggml-rpc.0.dylib
+< lrwxr-xr-x ./Xenon AI.app/Contents/Resources/backend/runtime/libggml-rpc.dylib
+< lrwxr-xr-x ./Xenon AI.app/Contents/Resources/backend/runtime/libggml.0.dylib
+< lrwxr-xr-x ./Xenon AI.app/Contents/Resources/backend/runtime/libggml.dylib
+< lrwxr-xr-x ./Xenon AI.app/Contents/Resources/backend/runtime/libllama-common.0.dylib
+< lrwxr-xr-x ./Xenon AI.app/Contents/Resources/backend/runtime/libllama-common.dylib
+< lrwxr-xr-x ./Xenon AI.app/Contents/Resources/backend/runtime/libllama.0.dylib
+< lrwxr-xr-x ./Xenon AI.app/Contents/Resources/backend/runtime/libllama.dylib
+< lrwxr-xr-x ./Xenon AI.app/Contents/Resources/backend/runtime/libmtmd.0.dylib
+< lrwxr-xr-x ./Xenon AI.app/Contents/Resources/backend/runtime/libmtmd.dylib
+< lrwxr-xr-x ./Xenon AI.app/Contents/Resources/python/bin/python
+< lrwxr-xr-x ./Xenon AI.app/Contents/Resources/python/bin/python3
+---
+> lrwxrwxrwx ./Xenon AI.app/Contents/Resources/backend/runtime/libggml-base.0.dylib
+> lrwxrwxrwx ./Xenon AI.app/Contents/Resources/backend/runtime/libggml-base.dylib
+> lrwxrwxrwx ./Xenon AI.app/Contents/Resources/backend/runtime/libggml-blas.0.dylib
+> lrwxrwxrwx ./Xenon AI.app/Contents/Resources/backend/runtime/libggml-blas.dylib
+> lrwxrwxrwx ./Xenon AI.app/Contents/Resources/backend/runtime/libggml-cpu.0.dylib
+> lrwxrwxrwx ./Xenon AI.app/Contents/Resources/backend/runtime/libggml-cpu.dylib
+> lrwxrwxrwx ./Xenon AI.app/Contents/Resources/backend/runtime/libggml-metal.0.dylib
+> lrwxrwxrwx ./Xenon AI.app/Contents/Resources/backend/runtime/libggml-metal.dylib
+> lrwxrwxrwx ./Xenon AI.app/Contents/Resources/backend/runtime/libggml-rpc.0.dylib
+> lrwxrwxrwx ./Xenon AI.app/Contents/Resources/backend/runtime/libggml-rpc.dylib
+> lrwxrwxrwx ./Xenon AI.app/Contents/Resources/backend/runtime/libggml.0.dylib
+> lrwxrwxrwx ./Xenon AI.app/Contents/Resources/backend/runtime/libggml.dylib
+> lrwxrwxrwx ./Xenon AI.app/Contents/Resources/backend/runtime/libllama-common.0.dylib
+> lrwxrwxrwx ./Xenon AI.app/Contents/Resources/backend/runtime/libllama-common.dylib
+> lrwxrwxrwx ./Xenon AI.app/Contents/Resources/backend/runtime/libllama.0.dylib
+> lrwxrwxrwx ./Xenon AI.app/Contents/Resources/backend/runtime/libllama.dylib
+> lrwxrwxrwx ./Xenon AI.app/Contents/Resources/backend/runtime/libmtmd.0.dylib
+> lrwxrwxrwx ./Xenon AI.app/Contents/Resources/backend/runtime/libmtmd.dylib
+> lrwxrwxrwx ./Xenon AI.app/Contents/Resources/python/bin/python
+> lrwxrwxrwx ./Xenon AI.app/Contents/Resources/python/bin/python3
++ echo MODES_EXIT=1
+MODES_EXIT=1
++ readlink /tmp/mnt/Applications
+/Applications
++ codesign --verify --deep --strict --verbose=2 '/tmp/ref/Xenon AI.app'
+/tmp/ref/Xenon AI.app: valid on disk
+/tmp/ref/Xenon AI.app: satisfies its Designated Requirement
++ echo CODESIGN_REF_EXIT=0
+CODESIGN_REF_EXIT=0
++ codesign --verify --deep --strict --verbose=2 '/tmp/mnt/Xenon AI.app'
+/tmp/mnt/Xenon AI.app: valid on disk
+/tmp/mnt/Xenon AI.app: satisfies its Designated Requirement
++ echo CODESIGN_DMG_EXIT=0
+CODESIGN_DMG_EXIT=0
++ cp -R '/tmp/mnt/Xenon AI.app' /tmp/copied.app
++ codesign --verify --deep --strict /tmp/copied.app
++ echo COPY_EXIT=0
+COPY_EXIT=0
++ hdiutil detach /tmp/mnt
+"disk7" ejected.
+++ hdiutil attach -nomount -readonly dmg-test/Neo-Local-AI-2.2.0-Mac.dmg
+++ head -1
+++ awk '{print $1}'
++ ATT=expected
++ sudo fsck_hfs -fn expected
+expected: No such file or directory
+Can't stat expected
+Can't open expected: No such file or directory
++ echo FSCK_EXIT=8
+FSCK_EXIT=8
++ hdiutil detach expected
+hdiutil: detach failed - No such file or directory
++ hdiutil create -layout NONE -fs HFS+ -format UDZO -srcfolder /tmp/ref -volname 'Xenon AI' /tmp/refimg.dmg
+created: /tmp/refimg.dmg
++ python3 -
+/tmp/refimg.dmg koly ver/flags (4, 512, 1) variant (2,)
+  blkx {'Attributes': '0x0050', 'CFName': 'whole disk (Apple_HFS : 0)', 'ID': '0', 'Name': 'whole disk (Apple_HFS : 0)'} b'mish' (1, 0, 148316, 0, 2056, 4294967294)
+  plst {'Attributes': '0x0050', 'ID': '0', 'Name': ''} b'\x00\x00\x00\x00' 1032
+dmg-test/Neo-Local-AI-2.2.0-Mac.dmg koly ver/flags (4, 512, 1) variant (1,)
+  blkx {'Attributes': '0x0050', 'CFName': 'whole disk (Apple_HFS : 0)', 'ID': '-1', 'Name': 'whole disk (Apple_HFS : 0)'} b'mish' (1, 0, 130320, 0, 520, 0)
++ true
