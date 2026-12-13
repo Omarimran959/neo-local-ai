@@ -11,12 +11,13 @@
   "macos": {
    "version": "2.2.0",
    "date": "2026-12-05",
-   "file": "Neo-Local-AI-2.2.0-Mac.zip",
-   "sha256": "77b7233826e17fb469a61808e47b975efe9a10b88316ff57e6c367994c647d44",
-   "size": "23.2 MB",
-   "kind": "ZIP",
-   "url": "https://getxenonai.pages.dev/downloads/Neo-Local-AI-2.2.0-Mac.zip",
-   "sha256_url": "https://getxenonai.pages.dev/downloads/Neo-Local-AI-2.2.0-Mac.zip.sha256"
+   "file": "Neo-Local-AI-2.2.0-Mac.dmg",
+   "sha256": "a813b178364911a3e54fee8a7c50631a1a0c7d466e04e215d97d33a638822709",
+   "size": "22.4 MB",
+   "kind": "DMG",
+   "url": "https://getxenonai.pages.dev/downloads/Neo-Local-AI-2.2.0-Mac.dmg",
+   "sha256_url": "https://getxenonai.pages.dev/downloads/Neo-Local-AI-2.2.0-Mac.dmg.sha256",
+   "zip_url": "https://getxenonai.pages.dev/downloads/Neo-Local-AI-2.2.0-Mac.zip"
   },
   "windows": {
    "version": "2.2.0",
